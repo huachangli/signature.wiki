@@ -1,13 +1,2 @@
-# 轨迹协议：
-	coord:x、y坐标
-	timestamp:时间戳
-	格式：{coord:[x,y,x1,y1,...],timestamp:[timestamp1,timestamp2,....]};
-	注：
-	1. 一个x、y,对应一个timestamp,
-	2. x=-1,y=0表示一笔的终点，-1，-1表示整个签名轨迹的结束。
-	例：
-	{coord:[341, 296, 355, 300, 363, 299, 365, 299, -1, 0,
-			649, 298, 640, 319, 639, 324, -1, 0，
-			898, 326, 919, 330, 948, 325, -1, 0, -1, -1],
-	timestamp:[1423046490,1423046490,1423046490]};
-	3笔画，3个时间戳
+* [产品文档](https://github.com/qiandaibao/signature/wiki/产品文档)
+* [签名轨迹协议](https://github.com/qiandaibao/signature/wiki/签名轨迹协议)
